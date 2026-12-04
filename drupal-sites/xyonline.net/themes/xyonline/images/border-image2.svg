@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   version="1.1"
+   id="svg4923"
+   viewBox="0 0 239.99999 105.99999"
+   height="106"
+   width="240">
+  <defs
+     id="defs4925">
+    <filter
+       y="-0.15000001"
+       x="-0.07"
+       height="1.35"
+       width="1.14"
+       id="filter5544"
+       style="color-interpolation-filters:sRGB">
+      <feFlood
+         id="feFlood5546"
+         result="flood"
+         flood-color="rgb(0,0,0)"
+         flood-opacity="0.65098" />
+      <feComposite
+         id="feComposite5548"
+         result="composite1"
+         operator="in"
+         in2="SourceGraphic"
+         in="flood" />
+      <feGaussianBlur
+         id="feGaussianBlur5550"
+         result="blur"
+         stdDeviation="5"
+         in="composite1" />
+      <feOffset
+         id="feOffset5552"
+         result="offset"
+         dy="3"
+         dx="3" />
+      <feComposite
+         id="feComposite5554"
+         result="composite2"
+         operator="over"
+         in2="offset"
+         in="SourceGraphic" />
+    </filter>
+  </defs>
+  <metadata
+     id="metadata4928">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title></dc:title>
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     style="display:inline"
+     transform="translate(-228.46426,-309.70114)"
+     id="layer1">
+    <path
+       mask="none"
+       clip-path="none"
+       style="display:inline;overflow:visible;visibility:visible;fill:#fafafa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;filter:url(#filter5544);enable-background:accumulate"
+       d="m 248.71427,319.91172 94.4812,-0.0276 c 28.951,0.99102 16.3287,20.0276 50.5188,20.0276 l 50,0 c 5,0 10,5 10,10 l 0,40 c 0,5 -5,10 -10,10 l -195,0 c -6.8233,0 -10,-5 -10,-10 l 0,-60 c 0,-5 5,-10 10,-10 z"
+       id="rect2531" />
+  </g>
+</svg>

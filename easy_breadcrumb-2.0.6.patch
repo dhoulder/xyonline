@@ -1,0 +1,27 @@
+diff -Naur /home/david/Downloads/drupal/easy_breadcrumb-2.x-dev/easy_breadcrumb/src/TitleResolver.php easy_breadcrumb/src/TitleResolver.php
+--- /home/david/Downloads/drupal/easy_breadcrumb-2.x-dev/easy_breadcrumb/src/TitleResolver.php	2024-01-04 04:09:27.000000000 +1100
++++ easy_breadcrumb/src/TitleResolver.php	2024-01-26 09:27:15.951298503 +1100
+@@ -70,14 +70,17 @@
+    */
+   public function getTitle(Request $request, Route $route) {
+     $url = Url::fromUri("internal:" . $request->getRequestUri());
+-    $route_parts = explode(".", $url->getRouteName());
+     $entity = NULL;
+-    $params = $url->getRouteParameters();
+-    if ($route_parts[0] === 'entity' && $route_parts[2] === 'canonical') {
+-      $entity_type = $route_parts[1];
+-      if (isset($params[$entity_type])) {
+-        $entity = $this->entityTypeManager->getStorage($entity_type)->load($params[$entity_type]);
++    try {
++      $route_parts = explode(".", $url->getRouteName());
++      $params = $url->getRouteParameters();
++      if ($route_parts[0] === 'entity' && $route_parts[2] === 'canonical') {
++        $entity_type = $route_parts[1];
++        if (isset($params[$entity_type])) {
++          $entity = $this->entityTypeManager->getStorage($entity_type)->load($params[$entity_type]);
++        }
+       }
++    } catch (\UnexpectedValueException $e) {
+     }
+     if ($entity !== NULL) {
+       $current_langcode = $this->languageManager->getCurrentLanguage()->getId();

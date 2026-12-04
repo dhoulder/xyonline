@@ -1,0 +1,638 @@
+html {
+    min-height: 100%;
+}
+
+body {
+    font-size: 100%;
+    font-family: 'Roboto', sans-serif;
+    word-spacing: 0.05em;
+
+    background-color:  #8787c8;
+    background: linear-gradient(to bottom right, hsl(240, 45%, 70%), hsl(240, 25%, 30%) 800px, hsl(240, 25%, 30%)) transparent no-repeat;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+hr {
+    border-color:  #e0e0e0;
+}
+
+textarea, input[type="text"], input[type="password"], input[type="datetime"], input[type="datetime-local"], input[type="date"], input[type="month"], input[type="time"], input[type="week"], input[type="number"], input[type="email"], input[type="url"], input[type="search"], input[type="tel"], input[type="color"] {
+    transition: border 0.2s linear 0s, box-shadow 0.2s linear 0s;
+    border-color: rgba(128, 141, 255, 0.8);
+    border-radius: 5px;
+    background: white;
+    border: 1px solid #CCCCCC;
+    padding-left: 0.5em;
+}
+
+textarea:focus, input[type="text"]:focus, input[type="password"]:focus, input[type="datetime"]:focus, input[type="datetime-local"]:focus, input[type="date"]:focus, input[type="month"]:focus, input[type="time"]:focus, input[type="week"]:focus, input[type="number"]:focus, input[type="email"]:focus, input[type="url"]:focus, input[type="search"]:focus, input[type="tel"]:focus, input[type="color"]:focus {
+    border-color: rgba(128, 141, 204, 0.8); /* rgba(82, 168, 236, 0.8);*/
+    box-shadow: 0 1px 1px rgba(0, 0, 0, 0.075) inset, 0 0 8px rgba(128, 141, 204, 0.6); /* rgba(82, 168, 236, 0.6); */
+    outline: 0 none;
+}
+
+a:link, a:visited, a:hover, a:active {
+    color: #9c1a1a;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+h2 {
+    font-size: 1.5em;
+}
+
+h3 {
+    font-size: 1.17em;
+}
+
+h1, h2, h3 {
+    color: #323269;
+}
+
+h1, h2, h3,
+.xy-column .views-field-title a,
+.xy-column span.views-field-changed {
+    font-family: 'Lato', sans-serif;
+}
+
+.node-preview-container {
+    position: static;
+    background: #fafafa;
+}
+
+.layout-container,
+#xy-outer {
+    background: #fafafa;
+    color: #222;
+    background-clip: padding-box;
+
+    border-width: 41px 25px 27px 21px;
+    border-style: solid;
+    border-color: transparent;
+    border-image-source: url("../images/border-image2.svg");
+    border-image-slice: 41 25 27 165;
+    border-image-width: 41px 25px 27px 165px;
+    border-image-repeat: repeat;
+
+    max-width: 84em;
+    margin-left: auto;
+    margin-right: auto;
+    position: relative; /* for slogan positioning */
+}
+
+#xy-branding {
+    float: left;
+    margin-top: -20px;
+    position: relative;
+    width: 112px;
+    margin-left: 0px;
+}
+
+#xy-branding  a.site-logo {
+    display: block;
+}
+
+#xy-branding .site-slogan {
+   white-space: nowrap;
+   position: absolute;
+   left: 130px;
+   top: -16px;
+   height: 24px;
+   line-height: 22px;
+   font-size: 16px;
+   width: auto;
+   border: 0px;
+   color: white;
+}
+
+#xy-branding .site-name {
+    display: none;
+}
+
+#xy-outer .region-primary-menu nav.block-menu {
+    white-space: nowrap;
+    float: right;
+}
+
+#xy-outer .region-primary-menu nav.block-menu ul.menu {
+    margin: 0 0 0.2em 0;
+    line-height: calc(1em + 4px);
+    background: #e3e3e9;
+    padding: 5px calc(0.5em + 7px);
+    border-radius: calc(0.5em + 7px) / 50%;
+}
+
+#xy-outer .region-primary-menu nav.block-menu li.menu-item {
+    display: inline;
+}
+
+#xy-outer .region-primary-menu nav.block-menu li.menu-item a {
+    padding-left: 0.5em;
+    padding-right: 0.5em;
+    border-right: solid 2px #cccccc;
+}
+
+#xy-outer .region-primary-menu nav.block-menu li.menu-item:last-child a {
+    border-right: none;	
+}
+
+.region-secondary-menu {
+    float: right;
+    clear: right;
+}
+
+#block-xyonline-search .xy-search-toggle,
+#block-xyonline-search h2 {
+    display: none;
+}
+
+#block-xyonline-search form {
+    text-align: right;
+    white-space: nowrap;
+}
+
+#block-xyonline-search .form-submit {
+  background: #fafafa url(../../../../../core/misc/icons/505050/loupe.svg) no-repeat center;
+  cursor: pointer;
+  height: 26px;
+  margin-left: 0;
+  margin-right: 0;
+  overflow: hidden;
+  padding: 0;
+  text-indent: -9999px;
+  direction: ltr;
+  width: 34px;
+  border: none;
+}
+
+#block-xyonline-search .form-submit:hover,
+#block-xyonline-search .form-submit:focus {
+  background: #dedede url(../../../../../core/misc/icons/424242/loupe.svg) no-repeat center;
+}
+
+#xy-outer > main {
+    clear: both;
+}
+
+#xy-sidebar {
+    float: left;
+    box-sizing: border-box;
+    width: 12em;
+    margin-left: 0;
+    margin-right: -12em;
+}
+
+#xy-header,
+.layout-content {
+    margin-left: 12em;
+}
+
+.layout-content {
+    overflow: hidden;
+}
+
+#xy-header {
+    text-align: left;
+}
+
+#xy-header h1 {
+    margin-top: 0;
+    display: inline-block; /* avoids word wrapping when floated box collides */
+    overflow: hidden;
+    white-space: nowrap;
+    text-overflow: ellipsis;
+    font: 400 32px 'Ubuntu', sans-serif;
+}
+
+.region-secondary-menu .contextual-region,
+.region-primary-menu .contextual-region {
+    z-index: 500;
+}
+
+#xy-header .contextual-region .contextual {
+    right: auto;
+    left: 0;
+}
+
+nav.breadcrumb {
+    padding: 5px 0;
+    display: block;
+    clear: right;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+nav.breadcrumb ol,
+nav.breadcrumb ol li {
+    display: inline;
+}
+
+nav.breadcrumb ol li:last-child {
+    color: #555;
+}
+
+
+.node__content {
+    line-height: 1.5;
+}
+
+.xy-column .views-field-body,
+.xy-column .field--name-body {
+    line-height: 1.5;
+}
+
+.views-field-body {
+    margin-top: 1em;
+    margin-bottom: 1em;
+}
+
+#xy-sidebar a.is-active,
+ul.menu a.is-active {
+    color: black;
+}
+
+
+.xy-column .views-field-title a,
+.xy-column span.views-field-changed {
+    font-weight: normal;
+}
+
+.layout-content .views-field-created,
+.layout-content .views-field-changed {
+    margin-left: 1em;
+    color: #555;
+    white-space: nowrap;
+    font-size: 0.8em;
+    float: right;
+    line-height: 2.2em;
+    margin-bottom: -0.28em;
+}
+
+.xy-column {
+    box-sizing: border-box;
+    overflow: hidden;
+    width: 50%;
+}
+
+.xy-column, .region-content, nav.breadcrumb {
+    padding-left: 15px;
+}
+
+.layout-content .views-field-title .field-content {
+    font-weight: normal;
+    font-size: 1.3em;
+}
+
+.layout-content .views-field-view-node {
+    font-size: 0.8em;
+}
+
+.xy-column div.block h2 {
+    color: white;
+    background: no-repeat top left #323269;
+    background: linear-gradient(to right, hsl(240, 20%, 52%), hsl(240, 30%, 35%) 300px, hsl(240, 30%, 35%)) transparent no-repeat;
+    border-radius: 10px 0 0 0;
+    padding: 0 15px 2px 15px;
+    margin-left: -15px;
+    font-weight: bold;
+}
+
+.xy-column-l {
+    float: left;
+    margin-right: -50%;
+    padding-right: 2px;
+}
+
+.xy-column-r {
+    margin-left: 50%;
+    padding-left: 17px;;
+}
+
+
+.layout-content div.views-row {
+    margin-top: 0.75em;
+}
+
+.layout-content div.views-row::after {
+    content: "";
+    display: table;
+    clear: both;
+}
+
+
+div.views-row .views-field-view-node:last-child {
+    clear: both;
+    margin-top: 0.5em;
+    padding-bottom: 0.5em;
+    border-bottom: 1px solid #e3e3e9;
+}
+
+div.layout-content
+div.view-id-images
+div.views-row {
+    max-width: 250px;
+    float: left;
+}
+
+div.layout-content
+div.view-id-images
+div.views-row:after {
+    clear: none;
+}
+
+article.node div.field--type-image:not(:last-of-type),
+.views-field-field-image:not(:last-child) {
+    clear: right;
+    float: right;
+    margin-left: 1em;
+    max-width: 50%;
+}
+
+.views-field-field-image a {
+    display: block;
+}
+
+.layout-content a img {
+    box-shadow: 3px 3px 10px #bbb;
+}
+
+.layout-content img {
+    display: block;
+    box-sizing: border-box;
+    max-width: 100%;
+    height: auto;
+}
+
+.views-field-field-image .item-list li {
+    list-style: none;
+}
+
+.node__content .field--type-image div.field__items div.field__item:not(:first-child) {
+    margin-top: 1em;
+}
+
+#xy-sidebar ul,
+.xy-column ul {
+    padding-left: 0;
+    margin-left: 0;
+}
+
+#xy-sidebar li,
+.xy-column li {
+    margin-left: 1.1em;
+}
+
+#xy-sidebar div.view-bloggers div.view-header {
+    display: none;
+}
+
+blockquote {
+    font-style: italic;
+    padding-right: 35px;
+    padding-left: 45px;
+    max-width: 30em;
+    background: url("../images/qclose.png") no-repeat bottom right;
+}
+
+
+blockquote:before {
+    background:  url("../images/qopen.png") no-repeat top left;
+    content: '';
+    height: 20px;
+    width: 40px;
+    float: left;
+}
+
+#xy-menu {
+    display: none;
+}
+
+ul.tabs {
+    border-bottom: 1px solid #d0d0d0;
+}
+
+.tabs > li {
+    margin: 0;
+}
+
+.tabs > li a {
+    border: 1px solid #d0d0d0;
+    margin-bottom: -1px;
+    margin-right: 0;
+    border-radius: 3px 3px 0 0;
+}
+
+.tabs > li.is-active a {
+    border-bottom: 1px solid #fafafa;
+}
+
+.tabs a {
+    background: #eaeaea;;
+}
+
+.tabs a.is-active {
+    background: transparent;
+}
+
+.node__meta {
+    color: #666;
+}
+
+.node__meta .node__submitted {
+    display: inline;
+}
+
+.node__meta .field--type-entity-reference {
+    display: inline;
+    font-style: italic;
+}
+
+.node__meta .field--type-entity-reference .field__item {
+    display: inline;
+}
+
+.node__meta .field--type-entity-reference .field__item:after {
+    content: ", ";
+}
+
+.node__meta .field--type-entity-reference .field__item:last-child:after {
+    content: ". ";
+}
+
+.node__meta .field--name-field-article-content:before {
+    color: #666;
+    font-style: italic;
+    content: "More articles about:";
+}
+
+
+.node__meta .field--name-field-authors:before {
+    font-style: normal;
+    color: #000;
+    content: " | ";
+}
+
+#xy-outer .region-footer {
+    text-align: center;
+}
+
+body.path-blogs .block-page-title-block {
+    display: none;
+}
+
+@media (max-width: 1000px) {
+    #xy-sidebar {
+	width: 9em;
+	margin-right: -9em;
+    }
+
+    #xy-header,
+    .layout-content {
+	margin-left: 9em;
+    }
+}
+
+
+@media (max-width: 800px) {
+
+    #search-block-form {
+	display: none;
+    }
+
+    #search-block-form.active {
+	display: block;
+    }
+
+    #block-xyonline-search .xy-search-toggle {
+	display: inline-block;
+	position: absolute;
+	top: -30px;
+	right: 0;
+	box-sizing: border-box;
+	border: 0;
+	padding: 0;
+	height: 20px;
+	width: 20px;
+	overflow: hidden;
+	background:  transparent url(../images/icons/ffffff/loupe.svg) center center no-repeat;
+	color: white;
+	cursor: pointer;
+	margin: 0;
+    }
+
+    #xy-branding {
+	margin-top: -20px;
+	margin-left: 0;
+	width: auto;
+    }
+
+    #xy-menu {
+	display: inline-block !important;
+	float: left;
+	width: 30px;
+	height: 30px;
+	margin: 0 5px 5px 2px;
+	background:  url(../../../../../core/misc/icons/ffffff/hamburger.svg);
+	background-repeat: no-repeat;
+	background-position: center center;
+	background-color: hsl(240, 25%, 40%);
+	border-radius: 3px;
+	padding: 0;
+    }
+
+    #xy-branding .site-slogan {
+	width: calc(100vw - 125px);
+	text-overflow: ellipsis;
+	white-space: nowrap;	
+	overflow: hidden;
+	display: inline-block;
+	margin-top: -4px;
+	margin-left: 2px;
+	position: absolute;
+	top: -5px;
+	left: 50px;
+    }
+
+    #xy-branding a.site-logo {
+	display: none;
+    }
+
+    #xy-header {
+	margin-left: 0;
+    }
+
+    #xy-header #block-welcome,
+    #xy-header #block-welcome div {
+	text-align: center;
+	overflow: hidden;
+	white-space: nowrap;
+	text-overflow: ellipsis;
+    }
+
+    #xy-header #block-welcome h1 {
+	display: inline;
+	font-size: 26px;
+	line-height: 30px;
+	margin: 0;
+	background: url("../logo.svg") left center / auto 30px no-repeat;
+	padding-left: 44px;
+    }
+
+    .mm-navbar {
+	background: url("../logo.svg") 20px center / auto 30px no-repeat;
+    }
+
+    #xy-sidebar,
+    #xy-outer .region-primary-menu nav.block-menu {
+	display: none !important;
+    }
+
+    .layout-content {
+	margin-left: 0;
+    }
+
+    .layout-container,
+    #xy-outer {
+	border-width: 36px 10px 27px 10px;
+	border-image-width: 41px 10px 27px 60px;
+    }
+
+    #block-xyonline-breadcrumbs {
+	padding: 1px 40px 0 54px;
+	background: url("../logo.svg") right top / 30px auto no-repeat;
+    }
+
+    nav.breadcrumb {
+	padding: 0;
+    }
+
+    .xy-column div.block h2 {
+	font-size: 24px;
+    }
+}
+
+@media (max-width: 650px) {
+
+    .xy-column {
+	width: auto;
+    }
+
+    .xy-column-l,
+    .xy-column-r {
+	float: none;
+	margin-right: 5px;
+	padding-right: 0;
+	margin-left: 5px;
+	padding-left: 15px;
+    }
+
+    .xy-column div.block h2,
+    #xy-header #block-welcome h1 {
+	font-size: 22px;
+    }
+}

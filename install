@@ -1,0 +1,45 @@
+#!/bin/sh
+
+here=$(dirname "$0")
+
+source=/var/www/drupal-8
+site_source=$here/drupal-sites
+dest=xyonline@xyonline.net:/home/xydrupal/xyonline.net
+site=/xyonline.net
+#### install drupal ###
+
+case "$1" in
+    dry-run)
+	args="-vn"
+	;;
+    commit)
+	args=
+	;;
+    *)
+	echo "Usage: $0 commit|dry-run">&2
+	exit 1
+	;;
+esac
+
+# Install Druapl core.
+# Don't clobber favicon.* - Dreamhost will replace with empty files if missing
+# Don't clobber .htaccess - installed manually
+rsync -a -L --delete $args  \
+      --exclude='/favicon.*' \
+      --exclude='/.well-known' \
+      --exclude='/.htaccess*' \
+      --exclude='.git/' \
+      --exclude='/sites/*' \
+      $source/ \
+      $dest/
+
+# Install site theme and modules ###
+# (TODO: need sites/default too?)
+
+rsync -a -L --delete $args \
+      --exclude='*~' \
+      --exclude='.git/' \
+      --exclude='/files' \
+      $site_source/$site/ \
+      $dest/sites/$site/
+

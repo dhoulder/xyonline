@@ -1,0 +1,166 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   width="240"
+   height="106"
+   viewBox="0 0 239.99999 105.99999"
+   id="svg4923"
+   version="1.1"
+   inkscape:version="0.91 r13725"
+   sodipodi:docname="xy-border-image.svg">
+  <defs
+     id="defs4925">
+    <filter
+       style="color-interpolation-filters:sRGB"
+       inkscape:label="Drop Shadow"
+       id="filter5544"
+       width="1.14"
+       height="1.35"
+       x="-0.07"
+       y="-0.15000001">
+      <feFlood
+         flood-opacity="0.65098"
+         flood-color="rgb(0,0,0)"
+         result="flood"
+         id="feFlood5546" />
+      <feComposite
+         in="flood"
+         in2="SourceGraphic"
+         operator="in"
+         result="composite1"
+         id="feComposite5548" />
+      <feGaussianBlur
+         in="composite1"
+         stdDeviation="5"
+         result="blur"
+         id="feGaussianBlur5550" />
+      <feOffset
+         dx="3"
+         dy="3"
+         result="offset"
+         id="feOffset5552" />
+      <feComposite
+         in="SourceGraphic"
+         in2="offset"
+         operator="over"
+         result="composite2"
+         id="feComposite5554" />
+    </filter>
+  </defs>
+  <sodipodi:namedview
+     id="base"
+     pagecolor="#ffffff"
+     bordercolor="#666666"
+     borderopacity="1.0"
+     inkscape:pageopacity="0.0"
+     inkscape:pageshadow="2"
+     inkscape:zoom="5.2223577"
+     inkscape:cx="118.89893"
+     inkscape:cy="53.802523"
+     inkscape:document-units="px"
+     inkscape:current-layer="layer1"
+     showgrid="false"
+     fit-margin-top="0"
+     fit-margin-left="0"
+     fit-margin-right="0"
+     fit-margin-bottom="-0.1"
+     inkscape:window-width="1795"
+     inkscape:window-height="955"
+     inkscape:window-x="1304"
+     inkscape:window-y="213"
+     inkscape:window-maximized="0"
+     showguides="true"
+     inkscape:guide-bbox="true"
+     units="px"
+     showborder="true">
+    <sodipodi:guide
+       position="-1.4799693e-06,130.391"
+       orientation="1,0"
+       id="guide5557" />
+    <sodipodi:guide
+       position="239.99999,-14.242148"
+       orientation="1,0"
+       id="guide5559"
+       inkscape:label=""
+       inkscape:color="rgb(0,0,255)" />
+    <sodipodi:guide
+       position="-22.563701,105.99999"
+       orientation="0,1"
+       id="guide6305"
+       inkscape:label=""
+       inkscape:color="rgb(0,0,255)" />
+    <sodipodi:guide
+       position="-14.60875,0"
+       orientation="0,1"
+       id="guide6307"
+       inkscape:label=""
+       inkscape:color="rgb(0,0,255)" />
+    <sodipodi:guide
+       position="164.99999,83.499993"
+       orientation="1,0"
+       id="guide4147"
+       inkscape:label=""
+       inkscape:color="rgb(0,0,255)" />
+    <sodipodi:guide
+       position="214.99999,26.562498"
+       orientation="1,0"
+       id="guide4149"
+       inkscape:label=""
+       inkscape:color="rgb(0,0,255)" />
+    <sodipodi:guide
+       position="230.43749,64.999995"
+       orientation="0,1"
+       id="guide4151"
+       inkscape:label=""
+       inkscape:color="rgb(0,0,255)" />
+    <sodipodi:guide
+       position="223.81299,26.999998"
+       orientation="0,1"
+       id="guide4153"
+       inkscape:label=""
+       inkscape:color="rgb(0,0,255)" />
+    <sodipodi:guide
+       position="20.999999,87.548651"
+       orientation="1,0"
+       id="guide4155"
+       inkscape:label=""
+       inkscape:color="rgb(0,0,255)" />
+  </sodipodi:namedview>
+  <metadata
+     id="metadata4928">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+        <dc:title />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1"
+     transform="translate(-228.46426,-309.70114)"
+     style="display:inline">
+    <path
+       sodipodi:nodetypes="ccscccccccc"
+       id="rect2531"
+       d="m 248.71427,319.91172 94.4812,-0.0276 c 28.951,0.99102 16.3287,20.0276 50.5188,20.0276 l 50,0 c 5,0 10,5 10,10 l 0,40 c 0,5 -5,10 -10,10 l -195,0 c -6.8233,0 -10,-5 -10,-10 l 0,-60 c 0,-5 5,-10 10,-10 z"
+       style="display:inline;overflow:visible;visibility:visible;fill:#fafafa;fill-opacity:1;fill-rule:nonzero;stroke:none;stroke-opacity:1;marker:none;marker-start:none;marker-mid:none;marker-end:none;filter:url(#filter5544);enable-background:accumulate"
+       inkscape:connector-curvature="0"
+       inkscape:export-xdpi="90"
+       inkscape:export-ydpi="90"
+       clip-path="none"
+       mask="none" />
+  </g>
+</svg>

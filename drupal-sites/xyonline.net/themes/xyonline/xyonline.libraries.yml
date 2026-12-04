@@ -1,0 +1,12 @@
+global-styling:
+  version: 1.0
+  css:
+    theme:
+      "https://fonts.googleapis.com/css?family=Lato:400,400i,700,700i|Ubuntu:400,400i,700|Roboto:400,400i,700,700i": { type: external, minified: true }
+      css/jquery.mmenu.all.css: {}
+      css/style.css: {}
+  js:
+    js/jquery.mmenu.all.js: {}
+    js/xyonline.js: {}
+  dependencies:
+    - core/jquery

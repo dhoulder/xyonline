@@ -1,0 +1,26 @@
+name: xyonline
+version: '1.1.0'
+type: theme
+description: 'Custom theme for xyonline.net'
+core_version_requirement: ^9 || ^10
+dependencies:
+  - classy:classy
+libraries:
+  - xyonline/global-styling
+base theme: classy
+regions:
+  branding: Branding
+  header: Header
+  primary_menu: 'Primary menu'
+  secondary_menu: 'Secondary menu'
+  highlighted: Highlighted
+  help: Help
+  page_top: 'Page top'
+  content: Content
+  content_l: 'Content left'
+  content_r: 'Content right'
+  sidebar_first: 'Sidebar first'
+  sidebar_second: 'Sidebar second'
+  page_bottom: 'Page bottom'
+  footer: Footer
+
