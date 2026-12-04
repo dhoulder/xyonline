@@ -10,17 +10,27 @@ I developed this theme in 2009 for Drupal 6, and updated it in 2018 for Drupal
 could be improved and line lengths for articles could be limited to make them
 more readable.
 
-## Additional modules ##
+All version numbers below are current as of 6 December 2026
 
-The site requires the following Drupal contributed modules
+## Additional modules and theme ##
 
-      addtoany
-      easy_breadcrumb
-      google_analytics
-      honeypot
-      pathauto
-      redirect
-      token
+The site requires the following Drupal contributed software:
+
+  - Modules:
+      ```
+      addtoany         2.0.5
+      easy_breadcrumb  2.0.6 (see note)
+      google_analytics 4.0.2
+      honeypot         2.1.3
+      pathauto         8.x-1.12
+      redirect         8.x-1.9
+      token            8.x-1.14
+      ```
+
+  - Theme:
+      ```
+      classy           1.0.2
+      ```
 
 It also uses the deprecated Drupal 10 ``book`` module. Used for
 https://xyonline.net/books/bibliography See https://www.drupal.org/project/book)
@@ -43,15 +53,31 @@ my primary means of managing the Drupal software installation. See
 
 I have an offsite master installation that lives on a development system.
 Updates are performed on that system, tested, and then ``rsync``ed into place on
-the live system. This method predates the modern method of managing the Drupal
-installation with ``composer``, and should probably be modernised. It would be
-nice to maintain the split between the runtime user and the code owner if
-possible.
+the production system. This method predates the modern method of managing the
+Drupal installation with ``composer``, and should probably be modernised. It
+would be nice to maintain the split between the runtime user and the code owner
+if possible.
 
 For migration to another host, the Drupal configuration should be exported from
-the live site currently on xyonline.net. Use
+the production site currently on xyonline.net. Use
 https://xyonline.net/admin/config/development/configuration/full/export
 
+### System dependencies ###
+
+- Web server: Apache
+- Database: mysql
+
+Production:
+- PHP 8.3.37
+- mysql  8.4.11-0ubuntu0.26.04.1
+- Apache/2.4.58 (Ubuntu)
+- Drupal: 10.6.22
+
+Development:
+- PHP 8.3.6 (cli) (built: Nov 18 2026 23:42:07) (NTS)
+- mysql  Ver 8.0.46-0ubuntu0.24.04.5 for Linux on x86_64 ((Ubuntu))
+- Apache/2.4.58 (Ubuntu)
+- Drupal: 10.6.22
 
 ## Backups ##
 
@@ -63,9 +89,9 @@ backup sites at any time. See
 - https://help.dreamhost.com/hc/en-us/articles/214878798-Hosting-plan-FAQs
 
 I also backup the Drupal installation to a ``*.tar.gz`` file and the database to
-a ``*.sql.gz`` on the live system before each software update, and those backup
-files typically stay there until they are overwritten at the next software
-update.
+a ``*.sql.gz`` on the production system before each software update, and those
+backup files typically stay there until they are overwritten at the next
+software update.
 
 ## History ##
 
