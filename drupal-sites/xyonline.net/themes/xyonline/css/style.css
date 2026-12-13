@@ -73,8 +73,8 @@ h1, h2, h3,
     border-width: 41px 25px 27px 21px;
     border-style: solid;
     border-color: transparent;
-    border-image-source: url("../images/border-image2.svg");
-    border-image-slice: 41 25 27 165;
+    border-image-source: url("../images/border-image2.png");
+    border-image-slice: 82 50 54 330;
     border-image-width: 41px 25px 27px 165px;
     border-image-repeat: repeat;
 
@@ -137,7 +137,7 @@ h1, h2, h3,
 }
 
 #xy-outer .region-primary-menu nav.block-menu li.menu-item:last-child a {
-    border-right: none;	
+    border-right: none;
 }
 
 .region-secondary-menu {
@@ -305,14 +305,17 @@ ul.menu a.is-active {
 .xy-column-l {
     float: left;
     margin-right: -50%;
-    padding-right: 2px;
+    padding-right: 4px;
 }
 
 .xy-column-r {
     margin-left: 50%;
-    padding-left: 17px;;
+    padding-left: 19px;
 }
 
+.region-content .node__content .text-formatted {
+    max-width: 70ch;
+}
 
 .layout-content div.views-row {
     margin-top: 0.75em;
@@ -548,7 +551,7 @@ body.path-blogs .block-page-title-block {
     #xy-branding .site-slogan {
 	width: calc(100vw - 125px);
 	text-overflow: ellipsis;
-	white-space: nowrap;	
+	white-space: nowrap;
 	overflow: hidden;
 	display: inline-block;
 	margin-top: -4px;

@@ -1,16 +1,14 @@
 # Drupal customisations for https://xyonline.net #
 
-This is the source code for the Drupal 10 version of xyonline.net
+This is the source code for the Drupal 11 version of xyonline.net
 
 It mainly defines the
 [custom xyonline theme](./drupal-sites/xyonline.net/themes/xyonline/).
 
 I developed this theme in 2009 for Drupal 6, and updated it in 2018 for Drupal
-8. It could be updated to use modern CSS features like grid layout. Spacing
-could be improved and line lengths for articles could be limited to make them
-more readable.
+8. It could be updated to use modern CSS features like grid layout.
 
-All version numbers below are current as of 6 December 2026
+All version numbers below are current as of 14 December 2026
 
 ## Additional modules and theme ##
 
@@ -18,28 +16,21 @@ The site requires the following Drupal contributed software:
 
   - Modules:
       ```
-      addtoany         2.0.5
-      easy_breadcrumb  2.0.6 (see note)
-      google_analytics 4.0.2
-      honeypot         2.1.3
-      pathauto         8.x-1.12
-      redirect         8.x-1.9
-      token            8.x-1.14
+      addtoany         2.0.7
+      easy_breadcrumb  2.0.11
+      google_analytics 4.0.3
+      honeypot         2.2.2
+      pathauto         8.x-1.16
+      redirect         8.x-1.13
+      token            8.x-1.18
+      book             2.0.4
       ```
 
   - Theme:
       ```
-      classy           1.0.2
+      stable           2.1.0
+      classy           2.0.2
       ```
-
-It also uses the deprecated Drupal 10 ``book`` module. Used for
-https://xyonline.net/books/bibliography See https://www.drupal.org/project/book)
-
-Note:
-- I patched ``easy_breadcrumb`` 2.0.6 with
-            ``./easy_breadcrumb-2.0.6.patch``
-  See https://www.drupal.org/project/easy_breadcrumb/issues/3415146#comment-15415602
-  This will hopefully not be necessary with 2.0.7 and later versions.
 
 ## Hosting ##
 
@@ -94,6 +85,8 @@ backup files typically stay there until they are overwritten at the next
 software update.
 
 ## History ##
+
+The Drupal 11 version was migrated from the Drupal 10 version in December 2026.
 
 The Drupal 10 version was migrated from the Drupal 9 version in 2024.
 
